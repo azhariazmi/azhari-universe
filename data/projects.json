@@ -1,0 +1,212 @@
+
+[
+  {
+    "id": "imagenow-upload",
+    "title": "ImageNow Upload",
+    "url": "https://imagenowupload.netlify.app/",
+    "favicon": "",
+    "category": "Image Tools",
+    "hosting": "Netlify",
+    "description": "Online image uploading application.",
+    "featured": true,
+    "published": true
+  },
+  {
+    "id": "azhari-media",
+    "title": "Azhari Media",
+    "url": "https://azharimedia.edgeone.dev/",
+    "favicon": "",
+    "category": "Media",
+    "hosting": "EdgeOne Pages",
+    "description": "Azhari Media digital platform.",
+    "featured": true,
+    "published": true
+  },
+  {
+    "id": "compress-it",
+    "title": "Compress It",
+    "url": "https://compressit.edgeone.dev/",
+    "favicon": "",
+    "category": "Image Tools",
+    "hosting": "EdgeOne Pages",
+    "description": "Online image compression tool.",
+    "featured": true,
+    "published": true
+  },
+  {
+    "id": "music-playlist",
+    "title": "Music Playlist",
+    "url": "https://musicplaylist.edgeone.dev/",
+    "favicon": "",
+    "category": "Media",
+    "hosting": "EdgeOne Pages",
+    "description": "Personal online music playlist.",
+    "featured": true,
+    "published": true
+  },
+  {
+    "id": "1tools",
+    "title": "1Tools",
+    "url": "https://1tools.edgeone.dev/",
+    "favicon": "",
+    "category": "Developer Tools",
+    "hosting": "EdgeOne Pages",
+    "description": "Online tools collection.",
+    "featured": false,
+    "published": true
+  },
+  {
+    "id": "subdown",
+    "title": "SubDown",
+    "url": "https://subdown.edgeone.dev/",
+    "favicon": "",
+    "category": "Utilities",
+    "hosting": "EdgeOne Pages",
+    "description": "Subtitle-related web application.",
+    "featured": false,
+    "published": true
+  },
+  {
+    "id": "playcode",
+    "title": "PlayCode",
+    "url": "https://playcode.edgeone.dev/",
+    "favicon": "",
+    "category": "Developer Tools",
+    "hosting": "EdgeOne Pages",
+    "description": "Online coding project.",
+    "featured": true,
+    "published": true
+  },
+  {
+    "id": "github-cdn",
+    "title": "GitHub CDN",
+    "url": "https://githubcdn.edgeone.dev/",
+    "favicon": "",
+    "category": "Developer Tools",
+    "hosting": "EdgeOne Pages",
+    "description": "GitHub-related CDN project.",
+    "featured": false,
+    "published": true
+  },
+  {
+    "id": "my-one-world",
+    "title": "My One World",
+    "url": "https://myoneworld.edgeone.dev/",
+    "favicon": "",
+    "category": "Personal",
+    "hosting": "EdgeOne Pages",
+    "description": "Personal digital project.",
+    "featured": false,
+    "published": true
+  },
+  {
+    "id": "bangau",
+    "title": "Bangau",
+    "url": "https://bangau.vercel.app/",
+    "favicon": "",
+    "category": "Experiments",
+    "hosting": "Vercel",
+    "description": "Creative web experiment.",
+    "featured": false,
+    "published": true
+  },
+  {
+    "id": "flappcow",
+    "title": "FlappCow",
+    "url": "https://flappcow.vercel.app/",
+    "favicon": "",
+    "category": "Games",
+    "hosting": "Vercel",
+    "description": "Browser game featuring a flying cow.",
+    "featured": true,
+    "published": true
+  },
+  {
+    "id": "digi-mon",
+    "title": "Digi-Mon",
+    "url": "https://digi-mon.netlify.app/",
+    "favicon": "",
+    "category": "Games",
+    "hosting": "Netlify",
+    "description": "Interactive Digimon mathematics game.",
+    "featured": true,
+    "published": true
+  },
+  {
+    "id": "experiment-20-11",
+    "title": "Experiment 20-11",
+    "url": "https://experiment-20-11.netlify.app/",
+    "favicon": "",
+    "category": "Experiments",
+    "hosting": "Netlify",
+    "description": "Web development experiment.",
+    "featured": false,
+    "published": true
+  },
+  {
+    "id": "jutawan",
+    "title": "Jutawan",
+    "url": "https://jutawan.netlify.app/",
+    "favicon": "",
+    "category": "Business",
+    "hosting": "Netlify",
+    "description": "Business website demonstration.",
+    "featured": true,
+    "published": true
+  },
+  {
+    "id": "hex-color-code-lab",
+    "title": "Hex Color Code Lab",
+    "url": "https://hexcolorcodelab.netlify.app/",
+    "favicon": "",
+    "category": "Developer Tools",
+    "hosting": "Netlify",
+    "description": "HEX colour code tool.",
+    "featured": false,
+    "published": true
+  },
+  {
+    "id": "buku-menu",
+    "title": "Buku Menu",
+    "url": "https://bukumenu.netlify.app/",
+    "favicon": "",
+    "category": "Business",
+    "hosting": "Netlify",
+    "description": "Digital menu project.",
+    "featured": false,
+    "published": true
+  },
+  {
+    "id": "your-shortlinker",
+    "title": "Your Shortlinker",
+    "url": "https://yourshortlinker.netlify.app/",
+    "favicon": "",
+    "category": "Utilities",
+    "hosting": "Netlify",
+    "description": "URL shortening application.",
+    "featured": true,
+    "published": true
+  },
+  {
+    "id": "quran-azhari",
+    "title": "Quran Azhari",
+    "url": "https://ayat2.netlify.app/",
+    "favicon": "",
+    "category": "Education",
+    "hosting": "Netlify",
+    "description": "Online Quran project.",
+    "featured": false,
+    "published": true
+  },
+  {
+    "id": "rumah-sewa",
+    "title": "Rumah Sewa",
+    "url": "https://rumah-sewa.netlify.app/",
+    "favicon": "",
+    "category": "Property",
+    "hosting": "Netlify",
+    "description": "House rental information website.",
+    "featured": true,
+    "published": true
+  }
+]
