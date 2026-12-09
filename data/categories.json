@@ -1,0 +1,75 @@
+
+[
+  {
+    "id": "web-applications",
+    "name": "Web Applications",
+    "icon": "globe",
+    "published": true
+  },
+  {
+    "id": "python-applications",
+    "name": "Python Applications",
+    "icon": "code",
+    "published": true
+  },
+  {
+    "id": "image-tools",
+    "name": "Image Tools",
+    "icon": "image",
+    "published": true
+  },
+  {
+    "id": "developer-tools",
+    "name": "Developer Tools",
+    "icon": "terminal",
+    "published": true
+  },
+  {
+    "id": "media",
+    "name": "Media & Entertainment",
+    "icon": "music",
+    "published": true
+  },
+  {
+    "id": "games",
+    "name": "Games",
+    "icon": "gamepad-2",
+    "published": true
+  },
+  {
+    "id": "utilities",
+    "name": "Utilities",
+    "icon": "wrench",
+    "published": true
+  },
+  {
+    "id": "experiments",
+    "name": "Experiments",
+    "icon": "flask-conical",
+    "published": true
+  },
+  {
+    "id": "business",
+    "name": "Business Projects",
+    "icon": "briefcase",
+    "published": true
+  },
+  {
+    "id": "education",
+    "name": "Education",
+    "icon": "graduation-cap",
+    "published": true
+  },
+  {
+    "id": "personal",
+    "name": "Personal Projects",
+    "icon": "user",
+    "published": true
+  },
+  {
+    "id": "property",
+    "name": "Property",
+    "icon": "house",
+    "published": true
+  }
+]
