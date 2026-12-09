@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#080810">
+<title>Admin Login | Azhari Universe</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;min-height:100vh;display:grid;
+ place-items:center;padding:20px;
+ font-family:system-ui,sans-serif;color:#fff;
+ background:radial-gradient(circle at top,#33205e,#080810 65%);
+}
+.login{
+ width:100%;max-width:390px;padding:32px;
+ background:#151522;border:1px solid #343044;
+ border-radius:24px;text-align:center;
+ box-shadow:0 20px 70px #0008;
+}
+.logo{font-size:48px}
+h1{margin:8px 0;font-size:27px}
+p{color:#aaa;font-size:14px}
+input,button{
+ width:100%;padding:15px;border-radius:12px;
+ font:inherit;margin-top:14px;
+}
+input{background:#090912;color:white;border:1px solid #45405b}
+button{
+ border:0;background:linear-gradient(100deg,#8055ff,#d04bca);
+ color:white;font-weight:700;cursor:pointer;
+}
+button:disabled{opacity:.5}
+#message{min-height:22px;margin-top:16px;font-size:13px}
+.footer{margin-top:25px;color:#777;font-size:11px}
+</style>
+</head>
+<body>
+<main class="login">
+ <div class="logo">🌌</div>
+ <h1>Azhari Universe</h1>
+ <p>Administrator Portal</p>
+
+ <form id="loginForm">
+  <input
+   type="password"
+   id="password"
+   placeholder="Enter admin password"
+   autocomplete="current-password"
+   required
+  >
+  <button id="submitBtn" type="submit">
+   Secure Login →
+  </button>
+ </form>
+
+ <div id="message" role="status"></div>
+ <div class="footer">
+  Protected Administrator Access · Azhari Media
+ </div>
+</main>
+
+<script>
+const form=document.getElementById("loginForm");
+const password=document.getElementById("password");
+const message=document.getElementById("message");
+const button=document.getElementById("submitBtn");
+
+async function checkSession(){
+ try{
+  const r=await fetch("/api/auth",{
+   credentials:"same-origin"
+  });
+  const d=await r.json();
+
+  if(d.authenticated){
+   location.replace("/admin/dashboard.html");
+  }
+ }catch(e){
+  message.textContent="Unable to connect to server.";
+ }
+}
+
+form.addEventListener("submit",async e=>{
+ e.preventDefault();
+
+ button.disabled=true;
+ button.textContent="Checking...";
+ message.textContent="";
+
+ try{
+  const r=await fetch("/api/auth",{
+   method:"POST",
+   credentials:"same-origin",
+   headers:{"Content-Type":"application/json"},
+   body:JSON.stringify({
+    password:password.value
+   })
+  });
+
+  const d=await r.json();
+
+  if(!r.ok){
+   throw new Error(d.message||"Login failed.");
+  }
+
+  message.style.color="#4ade80";
+  message.textContent="Login successful!";
+
+  location.replace("/admin/dashboard.html");
+
+ }catch(error){
+  message.style.color="#fb7185";
+  message.textContent=error.message;
+ }finally{
+  button.disabled=false;
+  button.textContent="Secure Login →";
+ }
+});
+
+checkSession();
+</script>
+</body>
+</html>
