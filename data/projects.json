@@ -133,13 +133,13 @@
   },
   {
     "id": "experiment-20-11",
-    "title": "Experiment 20-11",
+    "title": "Experiment Jutawan",
     "url": "https://experiment-20-11.netlify.app/",
-    "favicon": "",
+    "favicon": "https://cdn-icons-png.flaticon.com/512/5582/5582711.png",
     "category": "Experiments",
     "hosting": "Netlify",
     "description": "Web development experiment.",
-    "featured": false,
+    "featured": true,
     "published": true
   },
   {
