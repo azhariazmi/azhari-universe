@@ -44,17 +44,6 @@
     "published": true
   },
   {
-    "id": "1tools",
-    "title": "1Tools",
-    "url": "https://1tools.edgeone.dev/",
-    "favicon": "",
-    "category": "Developer Tools",
-    "hosting": "EdgeOne Pages",
-    "description": "Online tools collection.",
-    "featured": false,
-    "published": true
-  },
-  {
     "id": "subdown",
     "title": "SubDown",
     "url": "https://subdown.edgeone.dev/",
