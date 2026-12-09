@@ -77,17 +77,6 @@
     "published": true
   },
   {
-    "id": "my-one-world",
-    "title": "My One World",
-    "url": "https://myoneworld.edgeone.dev/",
-    "favicon": "",
-    "category": "Personal",
-    "hosting": "EdgeOne Pages",
-    "description": "Personal digital project.",
-    "featured": false,
-    "published": true
-  },
-  {
     "id": "bangau",
     "title": "Bangau",
     "url": "https://bangau.vercel.app/",
