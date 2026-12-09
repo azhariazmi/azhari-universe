@@ -1,4 +1,3 @@
-
 [
   {
     "id": "imagenow-upload",
@@ -207,6 +206,17 @@
     "hosting": "Netlify",
     "description": "House rental information website.",
     "featured": true,
+    "published": true
+  },
+  {
+    "id": "renoise",
+    "title": "Renoise",
+    "url": "https://renoise.ai/mobile",
+    "favicon": "https://i.ibb.co/9m0ScWrW/1000002522.jpg",
+    "category": "Ai",
+    "hosting": "Other",
+    "description": "",
+    "featured": false,
     "published": true
   }
 ]
