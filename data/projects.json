@@ -3,7 +3,7 @@
     "id": "imagenow-upload",
     "title": "ImageNow Upload",
     "url": "https://imagenowupload.netlify.app/",
-    "favicon": "",
+    "favicon": "https://i.ibb.co/SpQZmFD/1000002623.webp",
     "category": "Image Tools",
     "hosting": "Netlify",
     "description": "Online image uploading application.",
