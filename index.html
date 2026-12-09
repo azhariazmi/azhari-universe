@@ -1,0 +1,1107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#080b18">
+  <meta name="color-scheme" content="dark">
+
+  <title>Azhari Universe | Explore My Digital World</title>
+  <meta name="description" content="Welcome to Azhari Universe. Explore web apps, digital tools, creative experiments and media projects created by Azhari Azmi from Malaysia.">
+  <meta name="keywords" content="Azhari Universe, Azhari Azmi, Ayie Media, web developer Malaysia, web apps, online tools, digital projects">
+  <meta name="author" content="Azhari Azmi">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <link rel="canonical" href="https://azhari-universe.vercel.app/">
+
+  <link rel="icon" href="https://i.ibb.co/211nvJcm/ic.png">
+  <link rel="apple-touch-icon" href="https://i.ibb.co/211nvJcm/ic.png">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Azhari Universe | Explore My Digital World">
+  <meta property="og:description" content="Web apps, creative experiments, digital tools and media projects by Azhari Azmi from Malaysia.">
+  <meta property="og:url" content="https://azhari-universe.vercel.app/">
+  <meta property="og:image" content="https://i.ibb.co/TBFMth3q/azhari-bin-azmi-ayiemedia.png">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Azhari Universe">
+  <meta name="twitter:description" content="Explore web apps, tools and creative projects by Azhari Azmi.">
+  <meta name="twitter:image" content="https://i.ibb.co/TBFMth3q/azhari-bin-azmi-ayiemedia.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Azhari Azmi",
+    "url": "https://azhari-universe.vercel.app/",
+    "image": "https://i.ibb.co/TBFMth3q/azhari-bin-azmi-ayiemedia.png",
+    "jobTitle": "Web Developer",
+    "sameAs": [
+      "https://github.com/azhariazmi",
+      "https://www.tiktok.com/@ayiemedia",
+      "https://youtube.com/@azhari-azmi",
+      "https://www.instagram.com/azhari_bin_azmi/"
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg: #080b18;
+      --panel: rgba(18,24,48,.76);
+      --line: rgba(255,255,255,.11);
+      --muted: #aab2ca;
+      --text: #f7f8ff;
+      --purple: #8b5cf6;
+      --cyan: #22d3ee;
+      --pink: #fb7185;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+      min-height: 100vh;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: -30%;
+      z-index: -2;
+      background:
+        radial-gradient(circle at 15% 20%,rgba(139,92,246,.24),transparent 28%),
+        radial-gradient(circle at 85% 15%,rgba(34,211,238,.18),transparent 27%),
+        radial-gradient(circle at 55% 85%,rgba(251,113,133,.14),transparent 30%);
+      animation: aurora 18s ease-in-out infinite alternate;
+    }
+
+    body::after {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      opacity: .2;
+      background-image: radial-gradient(#fff .7px,transparent .7px);
+      background-size: 34px 34px;
+    }
+
+    @keyframes aurora {
+      to {
+        transform: translate3d(4%,3%,0) rotate(8deg) scale(1.08);
+        filter: hue-rotate(45deg);
+      }
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input {
+      font: inherit;
+    }
+
+    .wrap {
+      width: min(1120px,calc(100% - 36px));
+      margin: auto;
+    }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(8,11,24,.76);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav {
+      height: 70px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 900;
+      letter-spacing: -.5px;
+    }
+
+    .brand-mark {
+      width: 37px;
+      height: 37px;
+      border-radius: 13px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(135deg,var(--purple),var(--cyan));
+      box-shadow: 0 8px 28px #8b5cf655;
+    }
+
+    .gradient {
+      background: linear-gradient(100deg,#c4b5fd,#67e8f9 48%,#f9a8d4);
+      background-clip: text;
+      color: transparent;
+    }
+
+    .navlinks {
+      display: flex;
+      gap: 22px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .navlinks a:hover {
+      color: white;
+    }
+
+    .menu {
+      display: none;
+      background: none;
+      border: 1px solid var(--line);
+      color: white;
+      border-radius: 12px;
+      padding: 8px 11px;
+    }
+
+    .hero {
+      padding: 76px 0 48px;
+      display: grid;
+      grid-template-columns: 1.3fr .7fr;
+      align-items: center;
+      gap: 38px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 12px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: #ffffff08;
+      color: #d8d8ff;
+      font-size: 12px;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #34d399;
+      box-shadow: 0 0 14px #34d399;
+    }
+
+    h1 {
+      font-size: clamp(43px,7vw,78px);
+      line-height: .98;
+      letter-spacing: -4px;
+      margin: 22px 0 18px;
+    }
+
+    .hero p {
+      max-width: 620px;
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.8;
+    }
+
+    .actions {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-top: 26px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      padding: 12px 17px;
+      border-radius: 14px;
+      border: 1px solid var(--line);
+      font-weight: 750;
+      font-size: 13px;
+      transition: .2s;
+    }
+
+    .btn.primary {
+      background: linear-gradient(110deg,#7c3aed,#0891b2);
+      border: 0;
+      box-shadow: 0 12px 30px #4f46e544;
+    }
+
+    .btn:hover,
+    .project:hover {
+      transform: translateY(-3px);
+    }
+
+    .profile-card {
+      position: relative;
+      padding: 15px;
+      border: 1px solid var(--line);
+      border-radius: 30px;
+      background: linear-gradient(145deg,#ffffff13,#ffffff04);
+      box-shadow: 0 25px 80px #0007;
+      transform: rotate(2deg);
+    }
+
+    .profile-card img {
+      width: 100%;
+      aspect-ratio: 1;
+      object-fit: cover;
+      border-radius: 22px;
+      display: block;
+    }
+
+    .profile-caption {
+      padding: 14px 5px 3px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .profile-caption small {
+      color: var(--muted);
+    }
+
+    .orb {
+      position: absolute;
+      width: 95px;
+      height: 95px;
+      border-radius: 50%;
+      right: -22px;
+      top: -28px;
+      background: linear-gradient(135deg,#22d3eeaa,#8b5cf6aa);
+      filter: blur(1px);
+      z-index: -1;
+    }
+
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3,1fr);
+      gap: 12px;
+      margin: 8px 0 64px;
+    }
+
+    .stat {
+      padding: 18px;
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      background: #ffffff08;
+    }
+
+    .stat strong {
+      font-size: 25px;
+      display: block;
+    }
+
+    .stat span {
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    section {
+      padding: 28px 0 54px;
+    }
+
+    .section-head {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 18px;
+      margin-bottom: 22px;
+    }
+
+    h2 {
+      font-size: clamp(26px,4vw,38px);
+      letter-spacing: -1.5px;
+      margin: 0 0 7px;
+    }
+
+    .sub {
+      color: var(--muted);
+      font-size: 13px;
+      margin: 0;
+      line-height: 1.6;
+    }
+
+    .toolbar {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin: 20px 0;
+    }
+
+    .search {
+      flex: 1;
+      min-width: 190px;
+      padding: 13px 15px;
+      border-radius: 14px;
+      border: 1px solid var(--line);
+      background: #ffffff0a;
+      color: white;
+      outline: none;
+    }
+
+    .search:focus {
+      border-color: var(--purple);
+    }
+
+    .filters {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .filter {
+      border: 1px solid var(--line);
+      background: #ffffff08;
+      color: var(--muted);
+      border-radius: 999px;
+      padding: 10px 13px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+
+    .filter.active {
+      background: #8b5cf633;
+      color: white;
+      border-color: #a78bfa;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(3,minmax(0,1fr));
+      gap: 15px;
+    }
+
+    .project {
+      min-width: 0;
+      border: 1px solid var(--line);
+      border-radius: 19px;
+      background: linear-gradient(145deg,#ffffff0e,#ffffff05);
+      padding: 17px;
+      transition: .22s;
+      display: flex;
+      flex-direction: column;
+      min-height: 205px;
+    }
+
+    .project-top {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      margin-bottom: 13px;
+    }
+
+    .favicon {
+      width: 43px;
+      height: 43px;
+      border-radius: 13px;
+      background: #ffffff12;
+      object-fit: cover;
+      padding: 5px;
+      flex-shrink: 0;
+    }
+
+    .project h3 {
+      font-size: 15px;
+      margin: 0 0 4px;
+      overflow-wrap: anywhere;
+    }
+
+    .meta {
+      font-size: 10px;
+      color: #b8a7ff;
+    }
+
+    .project p {
+      font-size: 12px;
+      line-height: 1.65;
+      color: var(--muted);
+      margin: 0 0 17px;
+      flex: 1;
+    }
+
+    .project-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .host {
+      font-size: 10px;
+      color: #9ca3af;
+      border: 1px solid var(--line);
+      padding: 5px 8px;
+      border-radius: 999px;
+    }
+
+    .visit {
+      font-size: 12px;
+      font-weight: 800;
+      color: #a5f3fc;
+    }
+
+    .empty {
+      grid-column: 1/-1;
+      text-align: center;
+      padding: 40px 15px;
+      border: 1px dashed var(--line);
+      border-radius: 18px;
+      color: var(--muted);
+    }
+
+    .status {
+      font-size: 11px;
+      color: var(--muted);
+      margin: 10px 0 0;
+    }
+
+    .about {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .about-card {
+      padding: 23px;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      background: #ffffff08;
+    }
+
+    .about-card p {
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.8;
+    }
+
+    .socials {
+      display: flex;
+      gap: 9px;
+      flex-wrap: wrap;
+      margin-top: 16px;
+    }
+
+    .socials a {
+      padding: 10px 12px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      font-size: 12px;
+      color: #ddd;
+    }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 25px 0 35px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .footer-inner {
+      display: flex;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    @media(max-width:800px) {
+      .hero {
+        grid-template-columns: 1fr;
+        padding-top: 55px;
+      }
+
+      .profile-card {
+        max-width: 330px;
+        margin: 10px auto;
+      }
+
+      .grid {
+        grid-template-columns: repeat(2,minmax(0,1fr));
+      }
+
+      .navlinks {
+        display: none;
+      }
+
+      .menu {
+        display: block;
+      }
+
+      .navlinks.open {
+        display: flex;
+        position: absolute;
+        top: 69px;
+        left: 0;
+        right: 0;
+        padding: 18px;
+        background: #0c1023;
+        flex-direction: column;
+        border-bottom: 1px solid var(--line);
+      }
+    }
+
+    @media(max-width:540px) {
+      .wrap {
+        width: min(100% - 26px,1120px);
+      }
+
+      .nav {
+        height: 62px;
+      }
+
+      .hero {
+        padding: 44px 0 30px;
+        gap: 22px;
+      }
+
+      h1 {
+        letter-spacing: -2.5px;
+      }
+
+      .stats {
+        gap: 8px;
+        margin-bottom: 40px;
+      }
+
+      .stat {
+        padding: 13px;
+      }
+
+      .stat strong {
+        font-size: 21px;
+      }
+
+      .stat span {
+        font-size: 10px;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      .project {
+        min-height: 175px;
+      }
+
+      .about {
+        grid-template-columns: 1fr;
+      }
+
+      .section-head {
+        align-items: start;
+        flex-direction: column;
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+      *,*::before,*::after {
+        scroll-behavior: auto !important;
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="topbar">
+  <div class="wrap nav">
+
+    <a class="brand" href="#home" aria-label="Azhari Universe home">
+      <span class="brand-mark">✦</span>
+      <span>AZHARI <span class="gradient">UNIVERSE</span></span>
+    </a>
+
+    <nav class="navlinks" id="navlinks" aria-label="Main navigation">
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#connect">Connect</a>
+    </nav>
+
+    <button class="menu" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+  </div>
+</header>
+
+<main id="home">
+  <div class="wrap">
+
+    <section class="hero">
+
+      <div>
+        <span class="eyebrow">
+          <span class="dot"></span>
+          DIGITAL WORLD · MALAYSIA
+        </span>
+
+        <h1>
+          Welcome to<br>
+          <span class="gradient">My Universe.</span>
+        </h1>
+
+        <p>
+          A collection of websites, useful tools, creative experiments
+          and digital projects built by Azhari Azmi. Explore what I make,
+          test the tools and discover something interesting.
+        </p>
+
+        <div class="actions">
+          <a class="btn primary" href="#projects">🚀 Explore Projects</a>
+          <a class="btn" href="https://github.com/azhariazmi" target="_blank" rel="noopener">⌘ GitHub Profile</a>
+        </div>
+      </div>
+
+      <div class="profile-card">
+        <span class="orb"></span>
+
+        <img
+          src="https://i.ibb.co/TBFMth3q/azhari-bin-azmi-ayiemedia.png"
+          alt="Azhari Azmi, creator of Azhari Universe"
+          fetchpriority="high"
+        >
+
+        <div class="profile-caption">
+          <div>
+            <strong>Azhari Azmi</strong><br>
+            <small>Web Developer · Digital Creator</small>
+          </div>
+          <span>🇲🇾</span>
+        </div>
+      </div>
+
+    </section>
+
+    <div class="stats" aria-label="Project statistics">
+      <div class="stat">
+        <strong id="projectCount">—</strong>
+        <span>Published projects</span>
+      </div>
+
+      <div class="stat">
+        <strong id="categoryCount">—</strong>
+        <span>Categories</span>
+      </div>
+
+      <div class="stat">
+        <strong>24/7</strong>
+        <span>Digital universe</span>
+      </div>
+    </div>
+
+    <section id="projects">
+
+      <div class="section-head">
+        <div>
+          <h2>Explore Projects <span class="gradient">✦</span></h2>
+          <p class="sub">Web apps, utilities, media and experiments. One universe, many projects.</p>
+        </div>
+
+        <span class="eyebrow">⚡ Always exploring</span>
+      </div>
+
+      <div class="toolbar">
+
+        <input
+          class="search"
+          id="searchInput"
+          type="search"
+          placeholder="Search projects..."
+          aria-label="Search projects"
+        >
+
+        <div class="filters" id="filters" aria-label="Filter projects"></div>
+
+      </div>
+
+      <div class="grid" id="projectGrid" aria-live="polite">
+        <div class="empty">Loading projects from the universe…</div>
+      </div>
+
+      <p class="status" id="loadStatus">
+        Connecting to project database…
+      </p>
+
+    </section>
+
+    <section id="about">
+
+      <div class="section-head">
+        <div>
+          <h2>About This Universe</h2>
+          <p class="sub">A little corner of the internet built with curiosity.</p>
+        </div>
+      </div>
+
+      <div class="about">
+
+        <article class="about-card">
+          <h3>👨🏻‍💻 The Creator</h3>
+          <p>
+            I'm Azhari Azmi, a web developer and digital creator from Malaysia.
+            I enjoy building front-end experiences, useful web tools and
+            small experiments that turn ideas into working projects.
+          </p>
+        </article>
+
+        <article class="about-card">
+          <h3>🌌 The Mission</h3>
+          <p>
+            This page brings my digital projects together in one place.
+            New projects can be added through the private admin dashboard,
+            then appear here automatically when published.
+          </p>
+        </article>
+
+      </div>
+
+    </section>
+
+    <section id="connect">
+
+      <div class="section-head">
+        <div>
+          <h2>Find Me Online</h2>
+          <p class="sub">Follow the work and occasional experiments beyond this website.</p>
+        </div>
+      </div>
+
+      <div class="socials">
+        <a href="https://github.com/azhariazmi" target="_blank" rel="noopener">⌘ GitHub</a>
+        <a href="https://www.tiktok.com/@ayiemedia" target="_blank" rel="noopener">♪ TikTok</a>
+        <a href="https://youtube.com/@azhari-azmi" target="_blank" rel="noopener">▶ YouTube</a>
+        <a href="https://www.instagram.com/azhari_bin_azmi/" target="_blank" rel="noopener">◎ Instagram</a>
+        <a href="https://t.me/AzhariUniverse" target="_blank" rel="noopener">✈ Telegram</a>
+        <a href="https://x.com/ayiemedia" target="_blank" rel="noopener">𝕏 X</a>
+      </div>
+
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap footer-inner">
+    <span>© <span id="year"></span> Azhari Universe · Made in Malaysia 🇲🇾</span>
+    <span>Curiosity has no end.</span>
+  </div>
+</footer>
+
+<script>
+  // Vercel backend API
+  const API_URL = "/api/projects";
+
+  // Fallback projects appear if the API is unavailable.
+  const FALLBACK_PROJECTS = [
+    {
+      id:"music-playlist",
+      title:"Azhari Music Playlist",
+      url:"https://musicplaylist.edgeone.dev/",
+      favicon:"https://i.ibb.co/211nvJcm/ic.png",
+      category:"Music",
+      hosting:"EdgeOne Pages",
+      description:"A personal music playlist and radio-style listening experience.",
+      featured:true,
+      published:true
+    },
+    {
+      id:"azhari-media",
+      title:"Azhari Media",
+      url:"https://azharimedia.edgeone.dev/",
+      favicon:"https://i.ibb.co/211nvJcm/ic.png",
+      category:"Media",
+      hosting:"EdgeOne Pages",
+      description:"A central home for digital media projects.",
+      featured:true,
+      published:true
+    },
+    {
+      id:"image-uploader",
+      title:"ImageNow Upload",
+      url:"https://imagenowupload.netlify.app/",
+      favicon:"https://i.ibb.co/211nvJcm/ic.png",
+      category:"Tools",
+      hosting:"Netlify",
+      description:"Upload and share images online.",
+      published:true
+    },
+    {
+      id:"compress-it",
+      title:"Compress It",
+      url:"https://compressit.edgeone.dev/",
+      favicon:"https://i.ibb.co/211nvJcm/ic.png",
+      category:"Tools",
+      hosting:"EdgeOne Pages",
+      description:"Compress images into modern web-friendly formats.",
+      published:true
+    },
+    {
+      id:"digi-mon",
+      title:"Digi-Mon",
+      url:"https://digi-mon.netlify.app/",
+      favicon:"https://i.ibb.co/211nvJcm/ic.png",
+      category:"Games",
+      hosting:"Netlify",
+      description:"A playful Digimon-inspired learning game.",
+      published:true
+    },
+    {
+      id:"shortlinker",
+      title:"Your Shortlinker",
+      url:"https://yourshortlinker.netlify.app/",
+      favicon:"https://i.ibb.co/211nvJcm/ic.png",
+      category:"Tools",
+      hosting:"Netlify",
+      description:"Create and manage short links.",
+      published:true
+    },
+    {
+      id:"quran-azhari",
+      title:"Quran Azhari",
+      url:"https://ayat2.netlify.app/",
+      favicon:"https://i.ibb.co/211nvJcm/ic.png",
+      category:"Lifestyle",
+      hosting:"Netlify",
+      description:"A Quran reading web project.",
+      published:true
+    },
+    {
+      id:"house-rent",
+      title:"Rumah Sewa",
+      url:"https://rumah-sewa.netlify.app/",
+      favicon:"https://i.ibb.co/211nvJcm/ic.png",
+      category:"Lifestyle",
+      hosting:"Netlify",
+      description:"House rental information and enquiries.",
+      published:true
+    }
+  ];
+
+  const grid = document.getElementById("projectGrid");
+  const filtersEl = document.getElementById("filters");
+  const searchInput = document.getElementById("searchInput");
+  const statusEl = document.getElementById("loadStatus");
+
+  let projects = [];
+  let activeCategory = "All";
+
+  function safe(value) {
+    return String(value ?? "").replace(/[&<>"']/g, char => ({
+      "&":"&amp;",
+      "<":"&lt;",
+      ">":"&gt;",
+      '"':"&quot;",
+      "'":"&#39;"
+    }[char]));
+  }
+
+  function validUrl(value) {
+    try {
+      const url = new URL(value);
+      return ["http:","https:"].includes(url.protocol) ? url.href : "#";
+    } catch {
+      return "#";
+    }
+  }
+
+  function renderFilters() {
+    const categories = [
+      "All",
+      ...new Set(projects.map(p => p.category || "Other"))
+    ];
+
+    filtersEl.innerHTML = categories.map(category => `
+      <button
+        class="filter ${category === activeCategory ? "active" : ""}"
+        type="button"
+        data-category="${safe(category)}"
+      >${safe(category)}</button>
+    `).join("");
+
+    filtersEl.querySelectorAll("button").forEach(button => {
+      button.addEventListener("click", () => {
+        activeCategory = button.dataset.category;
+        renderFilters();
+        renderProjects();
+      });
+    });
+
+    document.getElementById("categoryCount").textContent =
+      Math.max(0,categories.length - 1);
+  }
+
+  function renderProjects() {
+    const term = searchInput.value.trim().toLowerCase();
+
+    const visible = projects.filter(project =>
+      (activeCategory === "All" ||
+        (project.category || "Other") === activeCategory) &&
+      [
+        project.title,
+        project.description,
+        project.category,
+        project.hosting
+      ].some(value => String(value || "").toLowerCase().includes(term))
+    );
+
+    if (!visible.length) {
+      grid.innerHTML = `
+        <div class="empty">
+          No projects found. Try another search or category.
+        </div>
+      `;
+      return;
+    }
+
+    grid.innerHTML = visible.map(project => {
+      const href = validUrl(project.url);
+      const icon = validUrl(project.favicon || "");
+
+      const favicon =
+        icon === "#"
+          ? "https://i.ibb.co/211nvJcm/ic.png"
+          : icon;
+
+      return `
+        <article class="project">
+
+          <div class="project-top">
+
+            <img
+              class="favicon"
+              src="${favicon}"
+              alt=""
+              loading="lazy"
+              onerror="this.src='https://i.ibb.co/211nvJcm/ic.png'"
+            >
+
+            <div>
+              <h3>${safe(project.title || "Untitled project")}</h3>
+              <span class="meta">
+                ${safe(project.category || "Other")}
+                ${project.featured ? " · ✦ Featured" : ""}
+              </span>
+            </div>
+
+          </div>
+
+          <p>${safe(project.description || "Explore this project.")}</p>
+
+          <div class="project-foot">
+            <span class="host">${safe(project.hosting || "Web")}</span>
+
+            <a
+              class="visit"
+              href="${href}"
+              target="_blank"
+              rel="noopener noreferrer"
+            >Open project ↗</a>
+          </div>
+
+        </article>
+      `;
+    }).join("");
+  }
+
+  async function loadProjects() {
+    try {
+      const response = await fetch(API_URL, {
+        headers: {
+          "Accept":"application/json"
+        },
+        cache:"no-store"
+      });
+
+      if (!response.ok) {
+        throw new Error("API returned " + response.status);
+      }
+
+      const data = await response.json();
+
+      if (!data || !Array.isArray(data.projects)) {
+        throw new Error("Unexpected API response. Expected { projects: [] }");
+      }
+
+      projects = data.projects.filter(project =>
+        project &&
+        project.published !== false &&
+        project.published !== 0
+      );
+
+      projects.sort((a,b) =>
+        Number(Boolean(b.featured)) -
+        Number(Boolean(a.featured)) ||
+        String(a.title || "").localeCompare(String(b.title || ""))
+      );
+
+      statusEl.textContent =
+        `Loaded ${projects.length} published projects from the live project database.`;
+
+    } catch (error) {
+
+      projects = FALLBACK_PROJECTS;
+
+      statusEl.textContent =
+        "Showing starter projects because the live API could not be reached. Check /api/projects when deploying.";
+
+      console.warn("Azhari Universe API:",error);
+    }
+
+    document.getElementById("projectCount").textContent =
+      projects.length;
+
+    renderFilters();
+    renderProjects();
+  }
+
+  // Search projects
+  searchInput.addEventListener("input",renderProjects);
+
+  // Footer year
+  document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+  // Mobile navigation
+  const menuBtn = document.getElementById("menuBtn");
+
+  menuBtn.addEventListener("click",() => {
+    const nav = document.getElementById("navlinks");
+    const opened = nav.classList.toggle("open");
+
+    menuBtn.setAttribute("aria-expanded",String(opened));
+  });
+
+  document.querySelectorAll("#navlinks a").forEach(link => {
+    link.addEventListener("click",() => {
+      document.getElementById("navlinks").classList.remove("open");
+      menuBtn.setAttribute("aria-expanded","false");
+    });
+  });
+
+  // Start
+  loadProjects();
+</script>
+
+</body>
+</html>
