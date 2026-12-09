@@ -143,17 +143,6 @@
     "published": true
   },
   {
-    "id": "buku-menu",
-    "title": "Buku Menu",
-    "url": "https://bukumenu.netlify.app/",
-    "favicon": "",
-    "category": "Business",
-    "hosting": "Netlify",
-    "description": "Digital menu project.",
-    "featured": false,
-    "published": true
-  },
-  {
     "id": "your-shortlinker",
     "title": "Your Shortlinker",
     "url": "https://yourshortlinker.netlify.app/",
