@@ -185,5 +185,16 @@
     "description": "",
     "featured": false,
     "published": true
+  },
+  {
+    "id": "homestay-staff",
+    "title": "Homestay Staff",
+    "url": "https://jutawanenterprise.com.my/blog/staff.php",
+    "favicon": "https://i.ibb.co/MygpL0H7/1000002631.webp",
+    "category": "Business",
+    "hosting": "Other",
+    "description": "",
+    "featured": false,
+    "published": true
   }
 ]
