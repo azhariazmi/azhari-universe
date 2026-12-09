@@ -1,0 +1,23 @@
+
+{
+  "site_name": "Azhari Universe",
+  "site_title": "Azhari Universe | Web Developer & Technology Explorer",
+  "site_description": "Explore Azhari Azmi's digital world. Discover web applications, Python projects, developer tools, experiments and technology.",
+  "site_url": "https://YOUR-VERCEL-DOMAIN.vercel.app",
+  "author": "Azhari Bin Azmi",
+  "username": "ayiemedia",
+  "location": "Malaysia",
+  "language": "en",
+  "country": "MY",
+  "tagline": "Explore My Digital World.",
+  "short_bio": "Web Developer, Python Enthusiast and Technology Explorer from Malaysia.",
+  "favicon": "",
+  "logo": "",
+  "theme": "dark",
+  "accent_color": "#8B5CF6",
+  "default_seo": true,
+  "social_links": true,
+  "show_featured_projects": true,
+  "show_experiments": true,
+  "maintenance_mode": false
+}
