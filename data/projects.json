@@ -174,5 +174,16 @@
     "description": "House rental information website.",
     "featured": true,
     "published": true
+  },
+  {
+    "id": "homestay-and-room",
+    "title": "Homestay and Room",
+    "url": "https://jutawanenterprise.com.my/blog/rent.html",
+    "favicon": "https://i.ibb.co/MygpL0H7/1000002631.webp",
+    "category": "Business",
+    "hosting": "Other",
+    "description": "",
+    "featured": false,
+    "published": true
   }
 ]
