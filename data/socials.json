@@ -1,0 +1,73 @@
+
+[
+  {
+    "id": "github-ayiemedia",
+    "name": "GitHub Ayiemedia",
+    "platform": "GitHub",
+    "url": "https://github.com/ayiemedia",
+    "published": true
+  },
+  {
+    "id": "github-azhariazmi",
+    "name": "GitHub Azhari Azmi",
+    "platform": "GitHub",
+    "url": "https://github.com/azhariazmi",
+    "published": true
+  },
+  {
+    "id": "tiktok",
+    "name": "TikTok",
+    "platform": "TikTok",
+    "url": "https://www.tiktok.com/@ayiemedia",
+    "published": true
+  },
+  {
+    "id": "youtube-azhari",
+    "name": "YouTube Azhari Azmi",
+    "platform": "YouTube",
+    "url": "https://youtube.com/@azhari-azmi",
+    "published": true
+  },
+  {
+    "id": "youtube-ayiemedia",
+    "name": "YouTube Ayiemedia",
+    "platform": "YouTube",
+    "url": "https://youtube.com/@ayiemedia",
+    "published": true
+  },
+  {
+    "id": "instagram",
+    "name": "Instagram",
+    "platform": "Instagram",
+    "url": "https://www.instagram.com/azhari_bin_azmi/",
+    "published": true
+  },
+  {
+    "id": "facebook-personal",
+    "name": "Facebook Personal",
+    "platform": "Facebook",
+    "url": "https://www.facebook.com/AzhariBinAzmi",
+    "published": true
+  },
+  {
+    "id": "facebook-ayiemedia",
+    "name": "Facebook Ayiemedia",
+    "platform": "Facebook",
+    "url": "https://www.facebook.com/4yiemedia/",
+    "published": true
+  },
+  {
+    "id": "telegram",
+    "name": "Telegram",
+    "platform": "Telegram",
+    "url": "https://t.me/AzhariUniverse",
+    "published": true
+  },
+  {
+    "id": "x",
+    "name": "X",
+    "platform": "X",
+    "url": "https://x.com/ayiemedia",
+    "published": true
+  }
+]
