@@ -207,5 +207,16 @@
     "description": "Save YouTube, TikTok, Instagram & Facebook Videos in Seconds",
     "featured": true,
     "published": true
+  },
+  {
+    "id": "my-weather",
+    "title": "My Weather",
+    "url": "https://cuaca-malaysia.vercel.app/",
+    "favicon": "https://i.ibb.co/tTTkrz6w/1000002727.webp",
+    "category": "Utilities",
+    "hosting": "Vercel",
+    "description": "Sistem Ramalan Kaji Cuaca Malaysia.",
+    "featured": false,
+    "published": true
   }
 ]
