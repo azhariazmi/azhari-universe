@@ -240,5 +240,16 @@
     "description": "Create instant WhatsApp links and QR codes with custom messages.",
     "featured": false,
     "published": true
+  },
+  {
+    "id": "winamp-azhari",
+    "title": "Winamp Azhari",
+    "url": "https://mywinamp.vercel.app/",
+    "favicon": "https://cdn.dribbble.com/userupload/33318726/file/original-bfb923444869c3301d8e8f63e4a80e89.png?resize=1200x900&vertical=center",
+    "category": "Media",
+    "hosting": "Vercel",
+    "description": "Playing audio, video files on Winamp Web Player",
+    "featured": false,
+    "published": true
   }
 ]
