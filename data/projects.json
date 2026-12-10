@@ -218,5 +218,16 @@
     "description": "Sistem Ramalan Kaji Cuaca Malaysia.",
     "featured": false,
     "published": true
+  },
+  {
+    "id": "png-to-webp",
+    "title": "PNG to WEBP",
+    "url": "https://cloudinary.com/tools/png-to-webp",
+    "favicon": "https://i.ibb.co/pm7PP0v/1000002729.webp",
+    "category": "Developer Tools",
+    "hosting": "Other",
+    "description": "Convert PNG to WEBP online with a free PNG to WEBP converter.",
+    "featured": false,
+    "published": true
   }
 ]
