@@ -229,5 +229,16 @@
     "description": "Convert PNG to WEBP online with a free PNG to WEBP converter.",
     "featured": false,
     "published": true
+  },
+  {
+    "id": "whats-gen",
+    "title": "Whats Gen",
+    "url": "https://wasapgen.vercel.app/",
+    "favicon": "https://wasapgen.vercel.app/assets/icons/icon-192.png",
+    "category": "Developer Tools",
+    "hosting": "Vercel",
+    "description": "Create instant WhatsApp links and QR codes with custom messages.",
+    "featured": false,
+    "published": true
   }
 ]
