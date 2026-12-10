@@ -251,5 +251,16 @@
     "description": "Playing audio, video files on Winamp Web Player",
     "featured": false,
     "published": true
+  },
+  {
+    "id": "cyberpunk-visualizer",
+    "title": "CYBERPUNK VISUALIZER",
+    "url": "https://audio-playlist-azhari.vercel.app/",
+    "favicon": "https://res.cloudinary.com/b7lci7jw/image/upload/v1796884618/cyberpunk.webp",
+    "category": "Media",
+    "hosting": "Vercel",
+    "description": "Multi Variety Music Playlist",
+    "featured": false,
+    "published": true
   }
 ]
