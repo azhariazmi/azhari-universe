@@ -262,5 +262,16 @@
     "description": "Multi Variety Music Playlist",
     "featured": false,
     "published": true
+  },
+  {
+    "id": "otaku-dev",
+    "title": "OTAKU DEV",
+    "url": "https://otaku-mydev.vercel.app/",
+    "favicon": "https://res.cloudinary.com/b7lci7jw/image/upload/v1797089107/Screenshot_20261212-232127.png",
+    "category": "Developer Tools",
+    "hosting": "Vercel",
+    "description": "Transform a single HTML document into separate HTML, CSS and JavaScript files",
+    "featured": false,
+    "published": true
   }
 ]
