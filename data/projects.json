@@ -273,5 +273,16 @@
     "description": "Transform a single HTML document into separate HTML, CSS and JavaScript files",
     "featured": false,
     "published": true
+  },
+  {
+    "id": "pixora-hub",
+    "title": "Pixora Hub",
+    "url": "https://pixorahub.vercel.app/",
+    "favicon": "https://res.cloudinary.com/b7lci7jw/image/upload/v1797516465/file_000000002884821192395f3998e2cdff.png",
+    "category": "Image Tools",
+    "hosting": "Vercel",
+    "description": "Select images from your device, preview them before uploading, then get a shareable Cloudinary URL. Original filenames are used automatically.",
+    "featured": false,
+    "published": true
   }
 ]
