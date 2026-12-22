@@ -284,5 +284,16 @@
     "description": "Select images from your device, preview them before uploading, then get a shareable Cloudinary URL. Original filenames are used automatically.",
     "featured": false,
     "published": true
+  },
+  {
+    "id": "universe-ai-studio",
+    "title": "Universe AI STUDIO",
+    "url": "https://azhari-ai-studio.vercel.app/",
+    "favicon": "https://res.cloudinary.com/b7lci7jw/image/upload/v1797934883/LOGO_1797934625283.png",
+    "category": "Ai",
+    "hosting": "Vercel",
+    "description": "Make your next idea\nready for creation.",
+    "featured": false,
+    "published": true
   }
 ]
